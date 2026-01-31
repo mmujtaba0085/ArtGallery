@@ -1,0 +1,103 @@
+/* General page style */
+body {
+    margin: 0;
+    font-family: 'Roboto', sans-serif;
+    background-color: #e8f4f8;
+}
+
+/* Makes each section scroll clearly */
+.page-section {
+    min-height: 30vh;
+    padding: 40px 20px;
+    scroll-margin-top: 80px;
+}
+
+/* Header */
+header {
+    background-color: #0b3c5d;
+    color: white;
+    text-align: center;
+}
+
+/* Navigation Bar */
+nav {
+    background-color: #1d6fa5;
+    position: sticky;
+    top: 0;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    margin: 0;
+    padding: 10px;
+}
+
+nav ul li {
+    margin: 0 10px;
+}
+
+/* Navigation links */
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    padding: 8px 12px;
+}
+
+/* Pseudo class */
+nav ul li a:hover {
+    background-color: #0b3c5d;
+    border-radius: 5px;
+}
+
+/* Gallery layout */
+.gallery {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+/* Art cards */
+.art-card {
+    background-color: white;
+    width: 30%;
+    padding: 10px;
+    text-align: center;
+    border-radius: 5px;
+}
+
+/* ID selector */
+#featured {
+    border: 2px solid #0b3c5d;
+}
+
+.art-card img {
+    width: 100%;
+    border-radius: 5px;
+}
+
+/* Fun facts section */
+.facts {
+    background-color: #dff1f7;
+    text-align: center;
+}
+
+/* Footer */
+footer {
+    background-color: #0b3c5d;
+    color: white;
+    text-align: center;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .gallery {
+        flex-direction: column;
+    }
+
+    .art-card {
+        width: 80%;
+        margin-bottom: 20px;
+    }
+}
